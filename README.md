@@ -23,12 +23,15 @@ Building practical frameworks and reproducible research artefacts for secure and
 | [Resilience-Indices](https://github.com/chrisgilbertp/Resilience-Indices) | Network resilience metrics with mathematical definitions, pseudocode, and Python implementations |
 | [Partner-Abuse-Prevention-Evidence-Companion](https://github.com/chrisgilbertp/Partner-Abuse-Prevention-Evidence-Companion) | Evidence package and trial ledger for narrative review |
 
-### Services & Collaboration
-- Reproducibility packages and companion repositories for academic papers
-- Technical consulting in cybersecurity, blockchain security, and cryptographic systems
-- Research collaboration on green computing, secure IoT, and cyber-physical systems
+### Services & Engagement
+I offer the following on a consulting or contract basis:
 
-**Available for consulting, contract work, and research partnerships.**  
+- **Reproducibility packages** — Companion repositories, analytical scripts, and evidence registers for academic papers and technical reports.
+- **Technical consulting** — Cybersecurity architecture, blockchain security reviews, cryptographic system design, and post-quantum migration planning.
+- **Research collaboration** — Joint work on green computing, secure IoT, cyber-physical systems, and related topics.
+- **Training & workshops** — Practical sessions on building reproducible research artefacts and applying cryptographic or resilience frameworks.
+
+**Available for short-term consulting, project-based work, and research partnerships.**  
 Contact: [cabilimi@tubmanu.edu.lr](mailto:cabilimi@tubmanu.edu.lr)
 
 ---
