@@ -1,14 +1,36 @@
-- 👋 Hi, I’m [@chrisgilbertp](https://github.com/chrisgilbertp)
-- 👀 I’m interested in Blockchain, Cybersecurity, IoT, Cyber-Physical Systems, Artificial Intelligence, Cryptography, energy-efficient algorithms, and sustainable computing, Website Applications, and Enterprise Applications.
-- 🌱 I’m currently learning advanced algorithm–hardware co-design, carbon-aware systems, and secure distributed architectures
-- 💞️ I’m looking to collaborate on research in green computing, secure IoT, blockchain security, AI systems, and cyber-physical systems
-- 📫 How to reach me: cabilimi@tubmanu.edu.lr
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: I work at the intersection of security, intelligence, and sustainability — turning theoretical ideas into practical frameworks for safer and greener computing
+# Chris Gilbert
+
+**Computer Scientist & Educator**  
+Research in cybersecurity, blockchain, AI systems, cryptography, and sustainable computing.  
+Building practical frameworks and reproducible research artefacts for secure and resilient systems.
+
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--5119--1281-green)](https://orcid.org/0009-0003-5119-1281)  
+[![Email](https://img.shields.io/badge/Email-cabilimi%40tubmanu.edu.lr-blue)](mailto:cabilimi@tubmanu.edu.lr)
 
 ---
 
-**Recent work**  
-Source data for *Energy-efficient algorithms and sustainable computing*  
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23293162.svg)](https://doi.org/10.5281/zenodo.23293162)
---->I want to a python code to create a calculator
+### Focus Areas
+- Cybersecurity & Cyber Resilience
+- Blockchain & Distributed Systems
+- Cryptography & Post-Quantum Transition
+- Edge AI & Sustainable Computing
+- Reproducible Research & Evidence Packages
+
+### Selected Public Work
+| Repository | Description |
+|------------|-------------|
+| [Cyber-Resilience-Review-Companion](https://github.com/chrisgilbertp/Cyber-Resilience-Review-Companion) | Companion materials, analytical examples, and figure generation for cyber-resilience reviews |
+| [Resilience-Indices](https://github.com/chrisgilbertp/Resilience-Indices) | Network resilience metrics with mathematical definitions, pseudocode, and Python implementations |
+| [Partner-Abuse-Prevention-Evidence-Companion](https://github.com/chrisgilbertp/Partner-Abuse-Prevention-Evidence-Companion) | Evidence package and trial ledger for narrative review |
+
+### Services & Collaboration
+- Reproducibility packages and companion repositories for academic papers
+- Technical consulting in cybersecurity, blockchain security, and cryptographic systems
+- Research collaboration on green computing, secure IoT, and cyber-physical systems
+
+**Available for consulting, contract work, and research partnerships.**  
+Contact: [cabilimi@tubmanu.edu.lr](mailto:cabilimi@tubmanu.edu.lr)
+
+---
+
+*Turning theoretical ideas into practical, inspectable frameworks.*
