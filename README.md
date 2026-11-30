@@ -26,10 +26,12 @@ Building practical frameworks and reproducible research artefacts for secure and
 ### Services & Engagement
 I offer the following on a consulting or contract basis:
 
-- **Reproducibility packages** — Companion repositories, analytical scripts, and evidence registers for academic papers and technical reports.
-- **Technical consulting** — Cybersecurity architecture, blockchain security reviews, cryptographic system design, and post-quantum migration planning.
-- **Research collaboration** — Joint work on green computing, secure IoT, cyber-physical systems, and related topics.
-- **Training & workshops** — Practical sessions on building reproducible research artefacts and applying cryptographic or resilience frameworks.
+- **Reproducibility packages** — Companion repositories, analytical scripts, claim registers, and figure sources for academic papers.
+- **Technical consulting** — Cybersecurity architecture, blockchain security reviews, cryptographic design, and post-quantum migration planning.
+- **Research collaboration** — Joint work on cyber resilience, secure IoT, green computing, and related topics.
+- **Training & workshops** — Practical sessions on building reproducible research artefacts and applying security frameworks.
+
+**One-page services overview:** [Chris_Gilbert_Services.pdf](https://github.com/chrisgilbertp/chrisgilbertp/blob/main/Chris_Gilbert_Services.pdf)
 
 **Available for short-term consulting, project-based work, and research partnerships.**  
 Contact: [cabilimi@tubmanu.edu.lr](mailto:cabilimi@tubmanu.edu.lr)
